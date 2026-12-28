@@ -13,9 +13,11 @@ __pycache__/
 
 # RAG data
 data/chroma/
+data/eval/chroma/
 
 # Experiment outputs
 outputs/
+/results/
 *.log
 
 # OS
